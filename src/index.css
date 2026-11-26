@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #172d2b;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --ink: #172d2b;
+  --green: #176b50;
+  --green-dark: #104637;
+  --mint: #dff0e8;
+  --gold: #d7b56d;
+  --muted: #687875;
+  --cream: #f7f8f3;
+
+  /* Variables used by the recovered October App.css */
+  --color-white: #ffffff;
+  --color-primary: #176b50;
+  --color-primary-dark: #104637;
+  --color-secondary: #176b50;
+  --color-text: #172d2b;
+  --color-light: #f7f8f3;
+  --color-border: #dfe6e2;
+  --color-gold: #d7b56d;
+  --color-text-light: #687875;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button, a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button:focus-visible, a:focus-visible {
+  outline: 3px solid #d7b56d;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #dff0e8;
+  color: #104637;
+}
