@@ -4,9 +4,9 @@
 .glim-header { box-shadow: 0 3px 20px #12382a0a; }
 .glim-topline { min-height: 30px; padding: 5px max(5%, calc((100% - 1280px) / 2)); display: flex; justify-content: space-between; gap: 15px; background: #104637; color: #fff; font-size: 11px; letter-spacing: .5px; }
 .glim-topline a { color: #fff; text-decoration: none; }
-.glim-nav { width: min(1280px, 92%); min-height: 94px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
-.glim-brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; text-decoration: none; }
-.glim-wordmark { font-size: 28px; font-weight: 800; color: #104637; line-height: 1; letter-spacing: 1px; }
+.glim-nav { position: relative; width: min(1280px, calc(100% - 48px)); min-width: 0; min-height: 94px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+.glim-brand { display: flex; align-items: center; gap: 12px; min-width: 0; flex-shrink: 1; text-decoration: none; }
+.glim-wordmark { min-width: 0; font-size: 28px; font-weight: 800; color: #104637; line-height: 1; letter-spacing: 1px; }
 .glim-wordmark > span { display: block; font-size: 9px; font-weight: 500; line-height: 1.5; margin-top: 6px; letter-spacing: .3px; }
 .glim-navigation { display: flex; align-items: center; gap: 23px; }
 .glim-navigation > a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 46px; text-decoration: none; font-size: 13px; font-weight: 600; color: #29433a; }
@@ -22,7 +22,7 @@
   .glim-nav { min-height: 80px; }
   .glim-menu-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 80px; min-height: 46px; padding: 8px 12px; background: #edf4ef; border: 1px solid #d3e1d9; border-radius: 5px; color: #104637; font-size: 13px; font-weight: 700; cursor: pointer; }
   .glim-menu-toggle > span:first-child { font-size: 21px; }
-  .glim-navigation { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 22px 6% 30px; border-top: 1px solid #e1e9e4; background: white; box-shadow: 0 20px 30px #0a30282b; max-height: calc(100dvh - 112px); overflow-y: auto; overscroll-behavior: contain; }
+  .glim-navigation { display: none; position: absolute; top: 100%; left: auto; right: 0; width: min(420px, 100%); padding: 22px 6% 30px; border: 1px solid #e1e9e4; border-radius: 12px; background: white; box-shadow: 0 20px 30px #0a30282b; max-height: calc(100dvh - 112px); overflow-y: auto; overscroll-behavior: contain; }
   .glim-navigation.is-open { display: flex; align-items: stretch; flex-direction: column; gap: 0; }
   .glim-navigation > a { padding: 12px; min-height: 48px; font-size: 16px; border-bottom: 1px solid #edf1ed; }
   .glim-navigation > a.active { background: #edf4ef; border-radius: 4px; box-shadow: inset 3px 0 #176b50; }
@@ -34,10 +34,10 @@
 }
 @media (max-width: 500px) {
   .glim-topline { font-size: 10px; padding-inline: 5%; }
-  .glim-nav { width: 90%; min-height: 76px; gap: 12px; }
+  .glim-nav { width: calc(100% - 32px); min-height: 76px; gap: 12px; }
   .glim-emblem { width: 51px; height: 51px; flex-basis: 51px; }
   .glim-brand { gap: 9px; }
-  .glim-wordmark { font-size: 23px; }
+  .glim-wordmark { font-size: 21px; }
   .glim-wordmark > span { font-size: 8px; letter-spacing: 0; }
   .glim-menu-toggle { min-width: 64px; padding: 8px; gap: 5px; font-size: 11px; }
   .site-footer .footer-main { grid-template-columns: minmax(0, 1fr); }
@@ -84,7 +84,7 @@
   .glim-emblem { width: 46px; height: 46px; flex-basis: 46px; }
   .glim-menu-toggle { min-width: 46px; width: 46px; height: 46px; padding: 0; }
   .glim-menu-toggle > span:last-child { display: none; }
-  .glim-navigation { right: 5%; width: 90%; max-height: calc(100dvh - 138px); }
+  .glim-navigation { right: 0; width: 100%; max-height: calc(100dvh - 138px); }
   .site-footer { padding: 28px 5% 0; }
   .site-footer .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding-bottom: 22px; }
   .site-footer .footer-brand { grid-column: 1 / -1; max-width: none; display: flex; align-items: center; gap: 20px; }

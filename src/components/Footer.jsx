@@ -9,7 +9,7 @@ function Footer() {
 
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              <BrandLogo/><span className="footer-wordmark">GLIM.</span>
+              <BrandLogo />
             </Link>
             <p className="footer-description">
               A place of prayer, the Word, and the love of Jesus Christ.
