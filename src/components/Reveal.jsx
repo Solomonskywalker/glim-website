@@ -15,10 +15,7 @@ export default function Reveal({ as: Element = 'div', children, className = '', 
     }
 
     const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        setIsVisible(true);
-        observer.disconnect();
-      }
+      setIsVisible(entry.isIntersecting);
     }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
 
     observer.observe(element);
