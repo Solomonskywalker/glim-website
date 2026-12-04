@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import BrandLogo from "./BrandLogo";
 
 function Footer() {
   return (
@@ -8,7 +9,7 @@ function Footer() {
 
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              GLIM<span>.</span>
+              <BrandLogo/><span className="footer-wordmark">GLIM.</span>
             </Link>
             <p className="footer-description">
               A place of prayer, the Word, and the love of Jesus Christ.
@@ -33,7 +34,7 @@ function Footer() {
           <div className="footer-column">
             <h3>Watch & Connect</h3>
             <div className="footer-links">
-              <a href="https://www.youtube.com/"
+              <a href="https://www.youtube.com/@GLIMTV-bz7dz"
                  target="_blank" rel="noreferrer">
                 Watch on YouTube
               </a>

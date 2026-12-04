@@ -1,0 +1,7 @@
+export const ministry = {
+  phone: '+237 670 025 147',
+  whatsapp: 'https://wa.me/237670025147',
+  youtube: 'https://www.youtube.com/@GLIMTV-bz7dz',
+  directions: 'https://www.google.com/maps?q=4.1139364,9.6470837&z=17&hl=en',
+  address: 'Bonendale Abattoir, opposite Petit Bonassama Hospital',
+};

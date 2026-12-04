@@ -1,9 +1,13 @@
-function About() {
-    return (
-        <main>
-            <h1>About</h1>
-        </main>
-    );
-}
+import { MediaFeature } from '../components/MinistryMedia';
+import MinistryPage, { PageSection } from '../components/MinistryPage';
+import leader from '../assets/leader_one.jpeg';
+import congregation from '../assets/congregation.jpg';
 
-export default About;
+export default function About() {
+  return <MinistryPage eyebrow="About us" title="Rooted in the Word. Walking in love." intro="A people of prayer, carrying the grace and love of God to our families, communities, and the nations." image={congregation} imageAlt="The GLIM church community gathered together">
+    <PageSection eyebrow="Our story" title="Who we are"><div className="mp-prose"><p>Grace Love International Ministries (also known as Glim City Cameroon) is a Bible-believing ministry committed to prayer, the teaching of God's Word, and spreading the love of Jesus Christ.</p><p>We exist to raise a generation that carries the grace and love of God to their families, communities, and the nations.</p></div><div className="mp-grid mp-grid-two"><article className="mp-card"><span className="mp-number">01 / OUR VISION</span><h3>A generation transformed</h3><p>To see a people filled with the grace of God and walking in His love, impacting their generation for Christ.</p></article><article className="mp-card"><span className="mp-number">02 / OUR MISSION</span><h3>Prayer. The Word. Love.</h3><p>To raise a praying people, teach the undiluted Word of God, and demonstrate the love of Jesus Christ to the world.</p></article></div></PageSection>
+    <MediaFeature path="/about"/>
+    <PageSection tone="mp-tinted"><div className="mp-split"><img className="mp-portrait" src={leader} alt="Bro. Valerie S.N, founder and leader of GLIM" loading="lazy"/><div><p className="mp-eyebrow">Our leader</p><h2>Bro. Valerie S.N</h2><p className="mp-role">Founder &amp; Leader</p><p>Bro. Valerie S.N is the Founder and Leader of Grace Love International Ministries. By the grace of God, he continues to lead the ministry in prayer, teaching, and the demonstration of God's power and love.</p><p>A servant of God called to lead a people of prayer and love, he continues to teach the Word, raise intercessors, and demonstrate the love of Jesus Christ.</p></div></div></PageSection>
+    <PageSection eyebrow="Our foundation" title="What we believe"><ol className="mp-beliefs">{['We believe in the Holy Trinity: God the Father, God the Son, and God the Holy Spirit.', 'We believe the Bible is the inspired and infallible Word of God.', 'We believe in salvation through faith in Jesus Christ alone.', 'We believe in the power of prayer and the work of the Holy Spirit.', 'We believe the Church is called to love one another and reach the lost.'].map(text => <li key={text}>{text}</li>)}</ol></PageSection>
+  </MinistryPage>;
+}
