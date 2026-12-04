@@ -43,7 +43,7 @@ export default function Navbar() {
   return <header className="site-header glim-header" ref={header}>
     <div className="glim-topline"><span>GLIM City Cameroon</span><a href="https://www.youtube.com/@GLIMTV-bz7dz" target="_blank" rel="noopener noreferrer">▶ Watch GLIM.TV <span aria-hidden="true">↗</span></a></div>
     <nav className="glim-nav" aria-label="Main navigation">
-      <Link to="/" className="glim-brand" onClick={closeMenu} aria-label="Grace Love International Ministries home"><BrandLogo/><span className="glim-wordmark">Grace Love<span>International Ministries</span></span></Link>
+      <Link to="/" className="glim-brand" onClick={closeMenu} aria-label="Grace Love International Ministries home"><BrandLogo/></Link>
       <button ref={toggle} type="button" className="glim-menu-toggle" aria-controls="glim-navigation" aria-expanded={menuOpen} aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} onClick={() => setMenuPath(current => current === pathname ? null : pathname)}><span aria-hidden="true">{menuOpen ? '✕' : '☰'}</span><span>{menuOpen ? 'Close' : 'Menu'}</span></button>
       <Navigation key={pathname} links={links} menuOpen={menuOpen} closeMenu={closeMenu}/>
     </nav>
