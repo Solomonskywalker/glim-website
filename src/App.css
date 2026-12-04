@@ -188,6 +188,7 @@
   width: min(850px, 100%);
   margin-inline: auto;
   color: var(--color-white);
+  animation: glim-fade-up 800ms cubic-bezier(.22, .75, .25, 1) both;
 }
 
 .hero-eyebrow {
@@ -337,6 +338,13 @@
   aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: center;
+  transition: transform 700ms cubic-bezier(.22, .75, .25, 1);
+  animation: glim-image-reveal 900ms ease both;
+}
+
+.service-image:hover img,
+.leader-image-wrapper:hover .leader-image {
+  transform: scale(1.035);
 }
 
 .service-image-label {
@@ -366,6 +374,7 @@
 /* service information */
 .service-content {
   min-width: 0;
+  animation: glim-fade-up 700ms 120ms cubic-bezier(.22, .75, .25, 1) both;
 }
 
 .section-eyebrow {
@@ -559,6 +568,7 @@
   gap: 64px;
   max-width: 1200px;
   margin-inline: auto;
+  animation: glim-fade-up 750ms cubic-bezier(.22, .75, .25, 1) both;
 
 }
 
@@ -705,6 +715,7 @@
   min-width: 0;
   margin: 0;
   color: var(--color-white);
+  animation: glim-fade-up 750ms cubic-bezier(.22, .75, .25, 1) both;
 }
 
 .watch-eyebrow {
@@ -857,11 +868,16 @@
   border: 1px solid var(--color-border);
   border-radius: 12px;
   transition:
-    transform 0.25s ease;
-  box-shadow: 0.25s ease;
-  border-color: 0.25s ease;
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+  animation: glim-fade-up 650ms cubic-bezier(.22, .75, .25, 1) both;
 
 }
+
+.next-step-card:nth-child(2) { animation-delay: 80ms; }
+.next-step-card:nth-child(3) { animation-delay: 160ms; }
+.next-step-card:nth-child(4) { animation-delay: 240ms; }
 
 .next-step-card:hover {
   transform: translateY(-5px);

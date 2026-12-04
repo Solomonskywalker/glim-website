@@ -23,7 +23,7 @@
   .glim-menu-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 80px; min-height: 46px; padding: 8px 12px; background: #edf4ef; border: 1px solid #d3e1d9; border-radius: 5px; color: #104637; font-size: 13px; font-weight: 700; cursor: pointer; }
   .glim-menu-toggle > span:first-child { font-size: 21px; }
   .glim-navigation { display: none; position: absolute; top: 100%; left: auto; right: 0; width: min(420px, 100%); padding: 22px 6% 30px; border: 1px solid #e1e9e4; border-radius: 12px; background: white; box-shadow: 0 20px 30px #0a30282b; max-height: calc(100dvh - 112px); overflow-y: auto; overscroll-behavior: contain; }
-  .glim-navigation.is-open { display: flex; align-items: stretch; flex-direction: column; gap: 0; }
+  .glim-navigation.is-open { display: flex; align-items: stretch; flex-direction: column; gap: 0; animation: glim-fade-up 220ms ease both; }
   .glim-navigation > a { padding: 12px; min-height: 48px; font-size: 16px; border-bottom: 1px solid #edf1ed; }
   .glim-navigation > a.active { background: #edf4ef; border-radius: 4px; box-shadow: inset 3px 0 #176b50; }
   .glim-mobile-heading { display: flex; flex-direction: column; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #176b50; padding: 0 12px 18px; }
