@@ -6,6 +6,7 @@ import '../pages/MinistryPages.css';
 import { ministry } from './ministryDetails';
 import { photos, pageMedia } from './ministryPhotos';
 import { PhotoGallery } from './MinistryMedia';
+import Reveal from './Reveal';
 
 export function ExternalLink({ href, children, className = 'mp-button' }) {
   return <a href={href} className={className} target="_blank" rel="noopener noreferrer">{children}<span aria-hidden="true"> ↗</span></a>;
@@ -14,7 +15,7 @@ export function WhatsApp({ children = 'Contact us on WhatsApp', message, classNa
   return <ExternalLink className={className} href={`${ministry.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`}>{children}</ExternalLink>;
 }
 export function PageSection({ eyebrow, title, children, tone = '', id }) {
-  return <section className={`mp-section ${tone}`} id={id}><div className="mp-container">{eyebrow && <p className="mp-eyebrow">{eyebrow}</p>}{title && <h2>{title}</h2>}{children}</div></section>;
+  return <Reveal as="section" className={`mp-section ${tone}`} id={id}><div className="mp-container">{eyebrow && <p className="mp-eyebrow">{eyebrow}</p>}{title && <h2>{title}</h2>}{children}</div></Reveal>;
 }
 export function VisitDetails() {
   return <div className="mp-details"><div><p className="mp-eyebrow">Every Sunday</p><h3>9:00 AM prompt</h3><p>A time of prayer, worship, and the Word.</p></div><div><p className="mp-eyebrow">Main Church · GLIM City Cameroon</p><h3>Worship with us</h3><p>{ministry.address}</p><ExternalLink href={ministry.directions} className="mp-text-link">Get directions</ExternalLink></div></div>;

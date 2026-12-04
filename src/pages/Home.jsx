@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import heroImage from "../assets/hero_second.jpeg";
 import worshipImage from "../assets/worship.jpeg";
 import leaderImage from "../assets/leader_one.jpeg";
+import Reveal from "../components/Reveal";
 
 
 
@@ -52,7 +53,7 @@ function Home() {
 
             {/* Ministry Prayer Image */}
 
-            <section className="ministry-transition">
+            <Reveal as="section" className="ministry-transition">
                 <div className="ministry-transition-overlay">
                     <div className="ministry-transition-content">
                         <p className="ministry-transition-eyebrow">
@@ -72,11 +73,11 @@ function Home() {
 
                 </div>
 
-            </section>
+            </Reveal>
 
 
             {/* sunday service section */}
-            <section className="service-section">
+            <Reveal as="section" className="service-section" delay={80}>
                 <div className="service-container">
 
                     <div className="service-image">
@@ -145,11 +146,11 @@ function Home() {
                     </div>
 
                 </div>
-            </section>
+            </Reveal>
             </div>
 
             <div className="welcome-stage">
-            <section className="welcome-section">
+            <Reveal as="section" className="welcome-section" delay={80}>
                 <div className="welcome-container">
                     <p className="section-eyebrow">WELCOME TO GLIM</p>
 
@@ -175,11 +176,11 @@ function Home() {
                     </Link>
                 </div>
 
-            </section>
+            </Reveal>
 
             </div>
 
-            <section className="leader-section">
+            <Reveal as="section" className="leader-section" delay={80}>
                 <div className="leader-container">
                     <div className="leader-image-wrapper">
                         <img src={leaderImage}
@@ -214,13 +215,13 @@ function Home() {
                         </Link>
                     </div>
                 </div>
-            </section>
+            </Reveal>
 
 
 
 
 
-            <section className="watch-section">
+            <Reveal as="section" className="watch-section" delay={80}>
                 <div
                     className="watch-background">
                     <div className="watch-overlay">
@@ -252,10 +253,10 @@ function Home() {
                         </div>
                     </div>
                 </div>
-            </section>
+            </Reveal>
 
             { /* Take your next step */}
-            <section className="next-steps-section">
+            <Reveal as="section" className="next-steps-section" delay={80}>
                 <div className="next-steps-container">
                     <div className="next-steps-heading">
                         <p className="section-eyebrow">YOUR JOURNEY STARTS HERE</p>
@@ -350,7 +351,7 @@ function Home() {
                         </article>
                     </div>
                 </div>
-            </section>
+            </Reveal>
         </main>
     );
 }
