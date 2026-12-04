@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      const base = '/glim-website';
+      const route = window.location.pathname.startsWith(base)
+        ? window.location.pathname.slice(base.length)
+        : window.location.pathname;
+      const destination = `${base}/?/${route.replace(/^\/+/, '')}${window.location.search}${window.location.hash}`;
+      window.location.replace(destination);
+    </script>
+  </head>
+  <body></body>
+</html>
