@@ -166,6 +166,9 @@
   position: relative;
   min-height: 620px;
   display: flex;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -177,6 +180,7 @@
   align-items: center;
   width: 100%;
   min-height: inherit;
+  border: 0;
   padding: 80px 5%;
   background: linear-gradient(90deg,
       rgb(11 37 69 / 95%) 0%,
@@ -206,7 +210,8 @@
   font-size: clamp(38px, 5vw, 64px);
   font-weight: 800;
   line-height: 1.12;
-  letter-spacing: -1.5px;
+  letter-spacing: -1.8px;
+  text-wrap: balance;
 }
 
 .hero-description {
