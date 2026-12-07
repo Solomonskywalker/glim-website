@@ -22,7 +22,7 @@
 .ministry-page .mp-prose { max-width: 830px; font-size: 18px; }
 .ministry-page .mp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 35px; }
 .ministry-page .mp-grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.ministry-page .mp-card { border: 1px solid #dfe6e2; border-radius: 10px; background: #fff; padding: 32px; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.ministry-page .mp-card { border: 1px solid #dfe6e2; border-radius: 14px; background: #fff; padding: 32px; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; box-shadow: 0 6px 20px #10463708; }
 .ministry-page .mp-card:hover { transform: translateY(-5px); border-color: #b8d3c5; box-shadow: 0 16px 34px #10463718; }
 .ministry-page .mp-card p { color: #52645e; }
 .ministry-page .mp-number { display: block; font-size: 11px; letter-spacing: 1.8px; color: #39715c; font-weight: 700; margin-bottom: 25px; }
@@ -30,7 +30,8 @@
 .ministry-page .mp-portrait { width: 100%; max-height: 560px; object-fit: contain; border-radius: 10px; background: #e9ede7; }
 .ministry-page .mp-role { color: var(--green); font-weight: 700; }
 .ministry-page .mp-button { display: inline-flex; gap: 12px; align-items: center; justify-content: center; padding: 14px 23px; min-height: 50px; border: 1px solid var(--green); border-radius: 5px; background: var(--green); color: white; text-decoration: none; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, transform .2s; }
-.ministry-page .mp-button:hover { background: var(--green-dark); transform: translateY(-2px); }
+.ministry-page .mp-button { border-radius: 999px; box-shadow: 0 10px 24px #10463718; transition: background .2s, transform .2s, box-shadow .2s; }
+.ministry-page .mp-button:hover { background: var(--green-dark); transform: translateY(-3px); box-shadow: 0 14px 30px #1046372b; }
 .ministry-page .mp-button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
 .ministry-page .mp-button-outline { background: transparent; color: var(--green); }
 .ministry-page .mp-button-outline:hover { color: white; }
@@ -104,8 +105,11 @@
 .ministry-page .mp-hero h1 { max-width: 720px; text-shadow: 0 2px 20px #092e2855; }
 .ministry-page .mp-hero .mp-intro { max-width: 560px; }
 .ministry-page .mp-hero-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-.ministry-page .mp-hero-links a { display: inline-flex; align-items: center; gap: 20px; min-height: 46px; border: 1px solid #ffffff66; border-radius: 4px; padding: 10px 18px; text-decoration: none; color: white; font-size: 13px; background: #123b3266; backdrop-filter: blur(4px); }
-.ministry-page .mp-hero-links a:hover { background: #176b50; }
+.ministry-page .mp-hero-links a { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; border: 1px solid #ffffff66; border-radius: 999px; padding: 10px 20px; text-decoration: none; color: white; font-size: 13px; background: #123b3266; backdrop-filter: blur(8px); transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease; }
+.ministry-page .mp-hero-links a:first-child { border-color: #ead39d; background: #fff; color: var(--green-dark); box-shadow: 0 10px 25px #03110e33; }
+.ministry-page .mp-hero-links a:first-child::before { content: '•'; color: var(--gold); font-size: 22px; line-height: 0; }
+.ministry-page .mp-hero-links a:hover { transform: translateY(-3px); background: #176b50; box-shadow: 0 12px 28px #03110e33; }
+.ministry-page .mp-hero-links a:first-child:hover { background: #f7e8ba; color: var(--green-dark); }
 .ministry-page .mp-media-feature { display: grid; grid-template-columns: 1.15fr 1fr; background: #104637; color: #fff; animation: glim-fade-in 800ms ease both; }
 .ministry-page .mp-feature-photo { min-height: 430px; position: relative; overflow: hidden; }
 .ministry-page .mp-feature-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 70%, #10463777); }
