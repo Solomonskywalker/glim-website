@@ -39,3 +39,7 @@
   .ministry-page .mp-photo-section { background-position: 62% center; }
   .ministry-page .mp-social-photo-section { background-position: 55% center; }
 }
+
+@media (min-width: 1400px) {
+  .ministry-page .mp-hero-content { width: 90%; max-width: none; margin-inline: 5%; }
+}

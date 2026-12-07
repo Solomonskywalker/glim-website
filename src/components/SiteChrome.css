@@ -185,3 +185,7 @@
   .site-footer .footer-map-column { grid-column: auto; }
   .site-footer .footer-bottom { margin-top: 2px; padding-block: 18px; gap: 8px; }
 }
+
+@media (min-width: 1400px) {
+  .glim-nav { width: 90%; max-width: none; }
+}
