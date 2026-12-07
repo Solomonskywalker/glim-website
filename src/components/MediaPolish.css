@@ -1,4 +1,10 @@
 /* Scoped visual treatment for image-led ministry sections. */
+.ministry-page { width: 100%; min-width: 0; overflow-x: clip; }
+.ministry-page .mp-container { width: min(1320px, calc(100% - 64px)); }
+.ministry-page .mp-grid > *, .ministry-page .mp-grid-two > *, .ministry-page .mp-split > *, .ministry-page .mp-details > * { min-width: 0; }
+.ministry-page .mp-button { width: fit-content; max-width: 100%; min-height: 46px; padding: 11px 18px; font-size: 13px; flex: 0 0 auto; }
+.ministry-page .mp-button .social-link-content { white-space: nowrap; }
+.site-footer .footer-container { width: min(1400px, 100%); }
 .ministry-page .mp-photo-section {
   position: relative;
   isolation: isolate;
@@ -27,6 +33,9 @@
 .footer-contact-link { display: inline-flex !important; align-items: center; gap: 8px; }
 .footer-contact-link .social-icon { color: #25d366; }
 @media (max-width: 650px) {
+  .ministry-page .mp-container { width: calc(100% - 32px); }
+  .ministry-page .mp-button { min-height: 48px; }
+  .ministry-page .mp-button .social-link-content { white-space: normal; }
   .ministry-page .mp-photo-section { background-position: 62% center; }
   .ministry-page .mp-social-photo-section { background-position: 55% center; }
 }
