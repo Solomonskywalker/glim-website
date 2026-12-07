@@ -42,7 +42,7 @@ function Footer() {
             <div className="footer-links">
               <a href="https://www.youtube.com/@GLIMTV-bz7dz"
                  target="_blank" rel="noreferrer">
-                Watch on YouTube
+                <span className="social-link-content"><SocialIcon name="youtube" />Watch on YouTube</span>
               </a>
             </div>
           </div>
