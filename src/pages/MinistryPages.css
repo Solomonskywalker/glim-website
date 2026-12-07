@@ -29,11 +29,11 @@
 .ministry-page .mp-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 65px; align-items: center; }
 .ministry-page .mp-portrait { width: 100%; max-height: 560px; object-fit: contain; border-radius: 10px; background: #e9ede7; }
 .ministry-page .mp-role { color: var(--green); font-weight: 700; }
-.ministry-page .mp-button { display: inline-flex; gap: 12px; align-items: center; justify-content: center; padding: 14px 23px; min-height: 50px; border: 1px solid var(--green); border-radius: 5px; background: var(--green); color: white; text-decoration: none; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, transform .2s; }
-.ministry-page .mp-button:hover { background: var(--green-dark); transform: translateY(-2px); }
+.ministry-page .mp-button { display: inline-flex; gap: 12px; align-items: center; justify-content: center; padding: 13px 22px; min-height: 50px; border: 1px solid var(--green); border-radius: 999px; background: var(--green); color: white; text-decoration: none; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 10px 24px #1046371c; transition: background .2s, border-color .2s, box-shadow .2s, transform .2s; }
+.ministry-page .mp-button:hover { background: var(--green-dark); border-color: var(--green-dark); transform: translateY(-2px); box-shadow: 0 14px 28px #1046372b; }
 .ministry-page .mp-button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
-.ministry-page .mp-button-outline { background: transparent; color: var(--green); }
-.ministry-page .mp-button-outline:hover { color: white; }
+.ministry-page .mp-button-outline { background: transparent; color: var(--green); box-shadow: none; }
+.ministry-page .mp-button-outline:hover { color: white; box-shadow: 0 10px 22px #10463724; }
 .ministry-page .mp-text-link { display: inline-block; font-weight: 700; font-size: 14px; color: var(--green); text-underline-offset: 5px; }
 .ministry-page .mp-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; align-items: center; }
 .ministry-page .mp-beliefs { list-style: decimal-leading-zero; padding-left: 40px; max-width: 880px; }
@@ -104,8 +104,8 @@
 .ministry-page .mp-hero h1 { max-width: 720px; text-shadow: 0 2px 20px #092e2855; }
 .ministry-page .mp-hero .mp-intro { max-width: 560px; }
 .ministry-page .mp-hero-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-.ministry-page .mp-hero-links a { display: inline-flex; align-items: center; gap: 20px; min-height: 46px; border: 1px solid #ffffff66; border-radius: 4px; padding: 10px 18px; text-decoration: none; color: white; font-size: 13px; background: #123b3266; backdrop-filter: blur(4px); }
-.ministry-page .mp-hero-links a:hover { background: #176b50; }
+.ministry-page .mp-hero-links a { display: inline-flex; align-items: center; gap: 12px; min-height: 46px; border: 1px solid #ffffff66; border-radius: 999px; padding: 10px 18px; text-decoration: none; color: white; font-size: 13px; background: #123b3266; box-shadow: 0 8px 20px #03110e1c; backdrop-filter: blur(4px); transition: background .2s, border-color .2s, box-shadow .2s, transform .2s; }
+.ministry-page .mp-hero-links a:hover { background: #176b50; border-color: #ffffffaa; transform: translateY(-2px); box-shadow: 0 12px 24px #03110e33; }
 .ministry-page .mp-media-feature { display: grid; grid-template-columns: 1.15fr 1fr; background: #104637; color: #fff; animation: glim-fade-in 800ms ease both; }
 .ministry-page .mp-feature-photo { min-height: 430px; position: relative; overflow: hidden; }
 .ministry-page .mp-feature-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 70%, #10463777); }
