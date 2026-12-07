@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import BrandLogo from './BrandLogo';
+import SocialIcon from './SocialIcon';
 import './SiteChrome.css';
 
 const links = [
@@ -41,7 +42,7 @@ export default function Navbar() {
 
   // Keying the menu to the route closes it for browser back/forward navigation too.
   return <header className="site-header glim-header" ref={header}>
-    <div className="glim-topline"><span>GLIM City Cameroon</span><a href="https://www.youtube.com/@GLIMTV-bz7dz" target="_blank" rel="noopener noreferrer">▶ Watch GLIM.TV</a></div>
+    <div className="glim-topline"><span>GLIM City Cameroon</span><a href="https://www.youtube.com/@GLIMTV-bz7dz" target="_blank" rel="noopener noreferrer"><span className="social-link-content"><SocialIcon name="youtube" />Watch GLIM.TV</span></a></div>
     <nav className="glim-nav" aria-label="Main navigation">
       <Link to="/" className="glim-brand" onClick={closeMenu} aria-label="Grace Love International Ministries home"><BrandLogo/></Link>
       <button ref={toggle} type="button" className="glim-menu-toggle" aria-controls="glim-navigation" aria-expanded={menuOpen} aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} onClick={() => setMenuPath(current => current === pathname ? null : pathname)}><span className="glim-menu-icon" aria-hidden="true"><i/><i/><i/></span></button>

@@ -46,6 +46,15 @@
   .site-footer .footer-main { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* Keep the medium-width header centered when the compact navigation is active. */
+@media (min-width: 501px) and (max-width: 1340px) {
+  .glim-nav { min-height: 84px; height: 84px; align-items: center; padding-block: 10px; gap: 24px; }
+  .glim-brand { flex: 0 1 auto; min-width: 0; align-items: center; }
+  .glim-emblem { flex: 0 0 54px; width: 54px; height: 54px; }
+  .glim-menu-toggle { flex: 0 0 46px; margin-left: auto; align-self: center; }
+  .glim-navigation { top: calc(100% + 8px); right: 0; }
+}
+
 /* Keep the full link row only where it has enough room. */
 @media (max-width: 1340px) {
   .glim-nav { width: min(1280px, calc(100% - 32px)); gap: 20px; }

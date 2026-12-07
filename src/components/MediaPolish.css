@@ -1,0 +1,32 @@
+/* Scoped visual treatment for image-led ministry sections. */
+.ministry-page .mp-photo-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+  background-color: var(--green-dark);
+  background-image: linear-gradient(105deg, #082c25eb 0%, #104637d9 52%, #104637a8 100%), var(--mp-section-image);
+  background-size: cover;
+  background-position: center;
+}
+.ministry-page .mp-photo-section::after { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 85% 15%, #d7b56d22, transparent 34%); pointer-events: none; }
+.ministry-page .mp-photo-section h2, .ministry-page .mp-photo-section h3 { color: #fff; }
+.ministry-page .mp-photo-section .mp-eyebrow { color: #ead39d; }
+.ministry-page .mp-photo-section > .mp-container { position: relative; z-index: 1; }
+.ministry-page .mp-photo-section .mp-card { border-color: #ffffff44; background: #ffffffec; box-shadow: 0 16px 36px #03110e40; }
+.ministry-page .mp-photo-section .mp-card h3 { color: var(--green-dark); }
+.ministry-page .mp-photo-section .mp-card p { color: #52645e; }
+.ministry-page .mp-photo-section .mp-number { color: var(--green); }
+.ministry-page .mp-social-photo-section { background-position: center 42%; }
+.ministry-page .mp-social-photo-section .mp-socials { position: relative; z-index: 1; }
+.ministry-page .mp-social-photo-section .mp-socials > * { border-color: #ffffff55; color: #fff; }
+.ministry-page .mp-social-photo-section .mp-socials a:hover { color: #ead39d; }
+.social-link-content { display: inline-flex; align-items: center; gap: 10px; }
+.social-icon { width: 21px; height: 21px; flex: 0 0 21px; }
+.mp-button .social-icon { width: 18px; height: 18px; }
+.footer-contact-link { display: inline-flex !important; align-items: center; gap: 8px; }
+.footer-contact-link .social-icon { color: #25d366; }
+@media (max-width: 650px) {
+  .ministry-page .mp-photo-section { background-position: 62% center; }
+  .ministry-page .mp-social-photo-section { background-position: 55% center; }
+}

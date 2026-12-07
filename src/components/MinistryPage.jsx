@@ -8,21 +8,23 @@ import { photos, pageMedia } from './ministryPhotos';
 import { PhotoGallery } from './MinistryMedia';
 import Reveal from './Reveal';
 import VisitForm from './VisitForm';
+import SocialIcon from './SocialIcon';
 
 export function ExternalLink({ href, children, className = 'mp-button' }) {
   return <a href={href} className={className} target="_blank" rel="noopener noreferrer">{children}</a>;
 }
 export function WhatsApp({ children = 'Contact us on WhatsApp', message, className }) {
-  return <ExternalLink className={className} href={`${ministry.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`}>{children}</ExternalLink>;
+  return <ExternalLink className={className} href={`${ministry.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`}><span className="social-link-content"><SocialIcon name="whatsapp"/>{children}</span></ExternalLink>;
 }
-export function PageSection({ eyebrow, title, children, tone = '', id }) {
-  return <Reveal as="section" className={`mp-section ${tone}`} id={id}><div className="mp-container">{eyebrow && <p className="mp-eyebrow">{eyebrow}</p>}{title && <h2>{title}</h2>}{children}</div></Reveal>;
+export function PageSection({ eyebrow, title, children, tone = '', id, className = '', mediaImage }) {
+  const imageStyle = mediaImage ? { '--mp-section-image': `url(${mediaImage})` } : undefined;
+  return <Reveal as="section" className={`mp-section ${tone} ${className} ${mediaImage ? 'mp-photo-section' : ''}`} id={id} style={imageStyle}><div className="mp-container">{eyebrow && <p className="mp-eyebrow">{eyebrow}</p>}{title && <h2>{title}</h2>}{children}</div></Reveal>;
 }
 export function VisitDetails() {
   return <div className="mp-details"><div><p className="mp-eyebrow">Every Sunday</p><h3>9:00 AM prompt</h3><p>A time of prayer, worship, and the Word.</p></div><div><p className="mp-eyebrow">Main Church · GLIM City Cameroon</p><h3>Worship with us</h3><p>{ministry.address}</p><ExternalLink href={ministry.directions} className="mp-text-link">Get directions</ExternalLink></div></div>;
 }
 export function SocialLinks() {
-  return <div className="mp-socials"><ExternalLink href={ministry.youtube} className="mp-text-link">YouTube · GLIM TV OFFICIAL</ExternalLink><ExternalLink href="https://www.instagram.com/glimcitycameroonofficial/" className="mp-text-link">Instagram · glimcitycameroonofficial</ExternalLink><ExternalLink href="https://www.tiktok.com/@glimcitycameroonofficial" className="mp-text-link">TikTok · glimcitycameroonofficial</ExternalLink><div><strong>Facebook · Glim City Cameroon</strong><p>Find us by name on Facebook.</p></div></div>;
+  return <div className="mp-socials"><ExternalLink href={ministry.youtube} className="mp-text-link"><span className="social-link-content"><SocialIcon name="youtube"/>YouTube · GLIM TV OFFICIAL</span></ExternalLink><ExternalLink href="https://www.instagram.com/glimcitycameroonofficial/" className="mp-text-link"><span className="social-link-content"><SocialIcon name="instagram"/>Instagram · glimcitycameroonofficial</span></ExternalLink><ExternalLink href="https://www.tiktok.com/@glimcitycameroonofficial" className="mp-text-link"><span className="social-link-content"><SocialIcon name="tiktok"/>TikTok · glimcitycameroonofficial</span></ExternalLink><div><span className="social-link-content"><SocialIcon name="facebook"/><strong>Facebook · Glim City Cameroon</strong></span><p>Find us by name on Facebook.</p></div></div>;
 }
 export default function MinistryPage({ title, eyebrow, intro, image = worship, imageAlt = 'Worship at Grace Love International Ministries', children }) {
   const [visitFormOpen, setVisitFormOpen] = useState(false);

@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import BrandLogo from "./BrandLogo";
 import LocationMap from "./LocationMap";
 import VisitForm from "./VisitForm";
+import SocialIcon from "./SocialIcon";
 
 function Footer() {
   const [visitFormOpen, setVisitFormOpen] = useState(false);
@@ -32,7 +33,7 @@ function Footer() {
             <a className="footer-contact-link"
                href="https://wa.me/237670025147"
                target="_blank" rel="noreferrer">
-              WhatsApp: +237 670 025 147
+              <span className="social-link-content"><SocialIcon name="whatsapp" />WhatsApp: +237 670 025 147</span>
             </a>
           </div>
 
