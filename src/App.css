@@ -169,7 +169,8 @@
   border: 0;
   outline: 0;
   box-shadow: none;
-  background-size: cover;
+  /* The source photo has a thin pink frame baked into its outer pixels. */
+  background-size: 103% 103%;
   background-position: center;
   background-repeat: no-repeat;
   background-color: var(--color-primary-dark);
