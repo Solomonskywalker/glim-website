@@ -4,7 +4,7 @@
   isolation: isolate;
   overflow: hidden;
   color: #fff;
-  background-color: var(--green-dark);
+  background-color: var(--green-dark) !important;
   background-image: linear-gradient(105deg, #082c25eb 0%, #104637d9 52%, #104637a8 100%), var(--mp-section-image);
   background-size: cover;
   background-position: center;

@@ -147,3 +147,41 @@
   .site-footer .footer-column > p, .site-footer .footer-links a, .site-footer .footer-contact-link { font-size: 12px; }
   .site-footer .footer-bottom { align-items: flex-start; flex-direction: column; gap: 6px; padding-block: 14px; }
 }
+
+/* Final responsive pass: keep the desktop header wide and stable, then switch to the compact menu below tablet width. */
+@media (min-width: 1041px) {
+  .glim-nav { width: min(1400px, calc(100% - 80px)); }
+  .glim-menu-toggle { display: none; }
+  .glim-navigation {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    max-height: none;
+    margin-left: auto;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .glim-mobile-heading, .glim-navigation > a.glim-mobile-call { display: none; }
+  .glim-navigation > a { min-height: 46px; padding: 10px 11px; font-size: 13px; }
+}
+
+@media (max-width: 1040px) {
+  .glim-nav { width: min(1280px, calc(100% - 32px)); }
+}
+
+@media (max-width: 500px) {
+  .site-footer { padding-top: 34px; }
+  .site-footer .footer-main { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-bottom: 30px; }
+  .site-footer .footer-brand { gap: 16px; align-items: flex-start; }
+  .site-footer .footer-column { padding-bottom: 2px; }
+  .site-footer .footer-column h3 { margin-bottom: 12px; }
+  .site-footer .footer-column > p { margin-bottom: 8px; line-height: 1.8; }
+  .site-footer .footer-links { gap: 10px; }
+  .site-footer .footer-map-column { grid-column: auto; }
+  .site-footer .footer-bottom { margin-top: 2px; padding-block: 18px; gap: 8px; }
+}

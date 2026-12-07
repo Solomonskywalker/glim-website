@@ -17,7 +17,10 @@ export function WhatsApp({ children = 'Contact us on WhatsApp', message, classNa
   return <ExternalLink className={className} href={`${ministry.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`}><span className="social-link-content"><SocialIcon name="whatsapp"/>{children}</span></ExternalLink>;
 }
 export function PageSection({ eyebrow, title, children, tone = '', id, className = '', mediaImage }) {
-  const imageStyle = mediaImage ? { '--mp-section-image': `url(${mediaImage})` } : undefined;
+  const imageStyle = mediaImage ? {
+    '--mp-section-image': `url("${mediaImage}")`,
+    backgroundImage: `linear-gradient(105deg, rgba(8, 44, 37, .92) 0%, rgba(16, 70, 55, .85) 52%, rgba(16, 70, 55, .66) 100%), url("${mediaImage}")`,
+  } : undefined;
   return <Reveal as="section" className={`mp-section ${tone} ${className} ${mediaImage ? 'mp-photo-section' : ''}`} id={id} style={imageStyle}><div className="mp-container">{eyebrow && <p className="mp-eyebrow">{eyebrow}</p>}{title && <h2>{title}</h2>}{children}</div></Reveal>;
 }
 export function VisitDetails() {
