@@ -187,5 +187,7 @@
 }
 
 @media (min-width: 1400px) {
-  .glim-nav { width: 90%; max-width: none; }
+  .glim-nav { width: 95%; max-width: none; }
+  .site-footer { padding-inline: 3%; }
+  .site-footer .footer-container { width: 100%; }
 }
