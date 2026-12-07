@@ -6,7 +6,7 @@
 .glim-topline a { color: #fff; text-decoration: none; }
 .glim-nav { position: relative; width: min(1280px, calc(100% - 48px)); min-width: 0; min-height: 94px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
 .glim-brand { display: flex; align-items: center; gap: 12px; min-width: 0; flex-shrink: 1; text-decoration: none; }
-.glim-wordmark { min-width: 0; font-size: 28px; font-weight: 800; color: #104637; line-height: 1; letter-spacing: 1px; }
+.glim-wordmark { min-width: 0; font-family: var(--font-sans); font-size: 28px; font-weight: 800; color: #104637; line-height: 1; letter-spacing: -.03em; }
 .glim-wordmark > span { display: block; font-size: 9px; font-weight: 500; line-height: 1.5; margin-top: 6px; letter-spacing: .3px; }
 .glim-navigation { display: flex; align-items: center; gap: 23px; }
 .glim-navigation > a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 46px; text-decoration: none; font-size: 13px; font-weight: 600; color: #29433a; }
@@ -96,8 +96,8 @@
 /* Compact branding and a navigation panel with room to breathe. */
 .glim-nav { gap: 40px; padding-block: 12px; min-height: 96px; }
 .glim-brand { gap: 14px; }
-.glim-wordmark { font-family: 'Playfair Display', Georgia, serif; font-size: 25px; font-weight: 600; letter-spacing: -.4px; line-height: 1.2; }
-.glim-wordmark > span { font-family: 'DM Sans', Arial, sans-serif; font-size: 10px; font-weight: 600; line-height: 1.5; margin-top: 5px; letter-spacing: 1.4px; text-transform: uppercase; }
+.glim-wordmark { font-family: var(--font-sans); font-size: 25px; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.glim-wordmark > span { font-family: var(--font-sans); font-size: 10px; font-weight: 700; line-height: 1.5; margin-top: 5px; letter-spacing: 1.4px; text-transform: uppercase; }
 .glim-navigation { gap: 8px; margin-left: auto; }
 .glim-navigation > a { padding: 10px 11px; white-space: nowrap; border-radius: 4px; }
 .glim-navigation > a:hover { background: #f0f5f1; }

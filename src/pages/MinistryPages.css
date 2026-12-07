@@ -2,7 +2,7 @@
 .ministry-page { background: #fff; color: var(--ink); line-height: 1.8; animation: glim-fade-in 500ms ease both; }
 .ministry-page .mp-container { width: min(1120px, 88%); margin-inline: auto; }
 .ministry-page h1, .ministry-page h2, .ministry-page h3 { line-height: 1.2; margin: 0 0 22px; color: var(--green-dark); }
-.ministry-page h1, .ministry-page h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+.ministry-page h1, .ministry-page h2 { font-family: var(--font-sans); font-weight: 800; letter-spacing: -.035em; text-wrap: balance; }
 .ministry-page h1 { font-size: clamp(38px, 5.5vw, 68px); max-width: 800px; }
 .ministry-page h2 { font-size: clamp(30px, 3.5vw, 44px); }
 .ministry-page h3 { font-size: 22px; }
