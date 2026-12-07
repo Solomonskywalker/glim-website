@@ -14,14 +14,17 @@
 .glim-navigation > a:hover { color: #176b50; }
 .glim-navigation > a.glim-visit { background: #176b50; color: white; padding: 12px 18px; border-radius: 5px; }
 .glim-menu-toggle, .glim-mobile-heading, .glim-nav-arrow, .glim-navigation > a.glim-mobile-call { display: none; }
+.glim-menu-icon { display: grid; gap: 5px; width: 22px; }
+.glim-menu-icon i { display: block; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s ease, opacity .2s ease; }
 .site-footer .footer-logo { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; }
 .site-footer .footer-logo .glim-emblem { width: 70px; height: 70px; flex-basis: 70px; }
 .site-footer .footer-logo .footer-wordmark { color: #fff; font-size: 30px; }
 .site-footer .footer-contact-link { overflow-wrap: anywhere; }
+.site-footer .footer-visit-button { margin-top: 12px; padding: 0; border: 0; background: transparent; color: var(--gold); font: inherit; font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.site-footer .footer-visit-button:hover { color: #fff; }
 @media (max-width: 1180px) {
   .glim-nav { min-height: 80px; }
-  .glim-menu-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 80px; min-height: 46px; padding: 8px 12px; background: #edf4ef; border: 1px solid #d3e1d9; border-radius: 5px; color: #104637; font-size: 13px; font-weight: 700; cursor: pointer; }
-  .glim-menu-toggle > span:first-child { font-size: 21px; }
+  .glim-menu-toggle { display: flex; align-items: center; justify-content: center; width: 46px; min-width: 46px; min-height: 46px; padding: 0; background: #edf4ef; border: 1px solid #d3e1d9; border-radius: 5px; color: #104637; cursor: pointer; }
   .glim-navigation { display: none; position: absolute; top: 100%; left: auto; right: 0; width: min(420px, 100%); padding: 22px 6% 30px; border: 1px solid #e1e9e4; border-radius: 12px; background: white; box-shadow: 0 20px 30px #0a30282b; max-height: calc(100dvh - 112px); overflow-y: auto; overscroll-behavior: contain; }
   .glim-navigation.is-open { display: flex; align-items: stretch; flex-direction: column; gap: 0; animation: glim-fade-up 220ms ease both; }
   .glim-navigation > a { padding: 12px; min-height: 48px; font-size: 16px; border-bottom: 1px solid #edf1ed; }
@@ -39,7 +42,7 @@
   .glim-brand { gap: 9px; }
   .glim-wordmark { font-size: 21px; }
   .glim-wordmark > span { font-size: 8px; letter-spacing: 0; }
-  .glim-menu-toggle { min-width: 64px; padding: 8px; gap: 5px; font-size: 11px; }
+  .glim-menu-toggle { width: 44px; min-width: 44px; }
   .site-footer .footer-main { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -93,6 +96,8 @@
 .glim-menu-toggle { margin-left: auto; }
 .site-footer { padding: 38px 5% 0; }
 .site-footer .footer-main { grid-template-columns: 1.2fr 1.25fr 1fr 1fr; gap: 28px; padding-bottom: 28px; align-items: start; }
+.site-footer .footer-map-column { grid-column: 1 / -1; }
+.site-footer .location-map-compact { max-width: 540px; }
 .site-footer .footer-brand { max-width: 280px; }
 .site-footer .footer-logo { margin-bottom: 12px; }
 .site-footer .footer-logo .glim-emblem { width: 52px; height: 52px; flex-basis: 52px; }
@@ -120,7 +125,6 @@
   .glim-wordmark > span { font-size: 8px; letter-spacing: .7px; }
   .glim-emblem { width: 46px; height: 46px; flex-basis: 46px; }
   .glim-menu-toggle { min-width: 46px; width: 46px; height: 46px; padding: 0; }
-  .glim-menu-toggle > span:last-child { display: none; }
   .glim-navigation { right: 0; width: 100%; max-height: calc(100dvh - 138px); }
   .site-footer { padding: 28px 5% 0; }
   .site-footer .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding-bottom: 22px; }

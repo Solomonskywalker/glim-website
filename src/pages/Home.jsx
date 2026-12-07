@@ -1,13 +1,16 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import heroImage from "../assets/hero_second.jpeg";
 import worshipImage from "../assets/worship.jpeg";
 import leaderImage from "../assets/leader_one.jpeg";
 import Reveal from "../components/Reveal";
+import VisitForm from "../components/VisitForm";
 
 
 
 
 function Home() {
+    const [visitFormOpen, setVisitFormOpen] = useState(false);
     return (
         <main>
 
@@ -244,7 +247,6 @@ function Home() {
                                 rel="noopener noreferrer"
                             >
                                 Watch Now on GLIM.TV
-                                <span aria-hidden> ↗</span>
                             </a>
 
                             <p className="watch-note">
@@ -283,9 +285,9 @@ function Home() {
                                 We'd love to welcome you.
                             </p>
 
-                            <Link to="/visit" className="next-step-link">
-                                Plan Your Visit <span aria-hidden="true">→</span>
-                            </Link>
+                            <button type="button" className="next-step-link next-step-button" onClick={() => setVisitFormOpen(true)}>
+                                Plan Your Visit
+                            </button>
                         </article>
 
                         <article className="next-step-card">
@@ -306,7 +308,7 @@ function Home() {
                                 target="_blank"
                                 rel="noopener nonreferrer"
                             >
-                                Send a Prayer Request <span aria-hidden="true">→</span>
+                                Send a Prayer Request
                             </a>
                         </article>
 
@@ -323,7 +325,7 @@ function Home() {
                             </p>
 
                             <Link to="/get-involved" className="next-step-link">
-                                Get Involed <span aria-hidden="true">→</span>
+                                Get Involed
                             </Link>
                         </article>
 
@@ -352,6 +354,7 @@ function Home() {
                     </div>
                 </div>
             </Reveal>
+            <VisitForm open={visitFormOpen} onClose={() => setVisitFormOpen(false)} />
         </main>
     );
 }

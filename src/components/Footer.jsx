@@ -1,7 +1,11 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import BrandLogo from "./BrandLogo";
+import LocationMap from "./LocationMap";
+import VisitForm from "./VisitForm";
 
 function Footer() {
+  const [visitFormOpen, setVisitFormOpen] = useState(false);
   return (
     <footer className="site-footer">
       <div className="footer-container">
@@ -20,6 +24,7 @@ function Footer() {
             <h3>Visit Us</h3>
             <p>Every Sunday at 9:00 AM</p>
             <p>Bonendale Abattoir, opposite Petit Bonassama Hospital</p>
+            <button type="button" className="footer-visit-button" onClick={() => setVisitFormOpen(true)}>Plan your visit</button>
           </div>
 
           <div className="footer-column">
@@ -41,6 +46,11 @@ function Footer() {
             </div>
           </div>
 
+          <div className="footer-column footer-map-column">
+            <h3>Find us</h3>
+            <LocationMap compact />
+          </div>
+
         </div>
 
         <div className="footer-bottom">
@@ -48,6 +58,7 @@ function Footer() {
           <p className="footer-bottom-tagline">Grace • Love • Faith</p>
         </div>
       </div>
+      <VisitForm open={visitFormOpen} onClose={() => setVisitFormOpen(false)} />
     </footer>
   );
 }

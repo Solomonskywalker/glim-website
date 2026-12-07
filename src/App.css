@@ -926,6 +926,14 @@
 
 }
 
+.next-step-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+}
+
 .next-step-link span {
   transition: transform 0.2s ease;
 }
@@ -969,6 +977,29 @@
   color: rgba(255, 255, 255, 0.8);
   padding: 72px 5% 0;
 }
+
+.location-map {
+  width: 100%;
+  min-height: 320px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: #dfe9e3;
+}
+
+.location-map iframe {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+}
+
+.location-map-compact,
+.location-map-compact iframe {
+  min-height: 180px;
+}
+
+.footer-map-column { min-width: 0; }
 
 .footer-container {
   width: min(1200px, 100%);
