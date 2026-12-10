@@ -877,19 +877,7 @@
     transform 0.25s ease,
     box-shadow 0.25s ease,
     border-color 0.25s ease;
-  animation: glim-fade-up 650ms cubic-bezier(.22, .75, .25, 1) both;
 
-}
-
-.next-step-card:nth-child(2) { animation-delay: 80ms; }
-.next-step-card:nth-child(3) { animation-delay: 160ms; }
-.next-step-card:nth-child(4) { animation-delay: 240ms; }
-
-.next-step-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--color-gold);
-  box-shadow: 0 12px 30px rgba(11, 37, 69, 0.08);
-  ;
 }
 
 .next-step-icon {
@@ -944,14 +932,66 @@
   transition: transform 0.2s ease;
 }
 
-.next-step-link:hover span {
-  transform: translateX(4px);
-}
-
 .next-step-link:focus-visible {
   outline: 2px solid var(--color-secondary);
   outline-offset: 5px;
   border-radius: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .next-step-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-gold);
+    box-shadow: 0 12px 30px rgba(11, 37, 69, 0.08);
+  }
+
+  .next-step-link:hover span {
+    transform: translateX(4px);
+  }
+}
+
+/* The visit dialog is also used from the homepage, outside .ministry-page. */
+.visit-form-dialog {
+  box-sizing: border-box;
+  max-height: min(760px, calc(100dvh - 24px));
+  overflow-y: auto;
+}
+
+.visit-form {
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+@media (max-width: 600px) {
+  .visit-form-dialog {
+    width: calc(100% - 24px);
+    max-height: calc(100dvh - 24px);
+    margin: 12px auto;
+  }
+
+  .visit-form {
+    padding: 24px 20px;
+    border-radius: 12px;
+  }
+
+  .visit-form h2 {
+    max-width: 15ch;
+    font-size: clamp(26px, 8vw, 34px);
+    line-height: 1.15;
+  }
+
+  .visit-form input,
+  .visit-form textarea {
+    font-size: 16px;
+  }
+
+  .visit-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .visit-form-actions .mp-button {
+    width: 100%;
+  }
 }
 
 /* Tablets */

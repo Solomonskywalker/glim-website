@@ -15,7 +15,12 @@ export default function Reveal({ as: Element = 'div', children, className = '', 
     }
 
     const observer = new IntersectionObserver(([entry]) => {
-      setIsVisible(entry.isIntersecting);
+      if (!entry.isIntersecting) return;
+
+      // Reveal sections once. Reversing the state when a section leaves the
+      // viewport makes mobile scrolling look like the content is bouncing.
+      setIsVisible(true);
+      observer.unobserve(entry.target);
     }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
 
     observer.observe(element);
