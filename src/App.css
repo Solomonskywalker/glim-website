@@ -1124,6 +1124,10 @@
   color: var(--color-white);
 }
 
+.footer-contact-link + .footer-contact-link {
+  margin-top: 12px;
+}
+
 .footer-social-links {
   display: flex;
   flex-wrap: wrap;

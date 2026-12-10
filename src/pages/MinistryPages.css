@@ -59,7 +59,7 @@
 .ministry-page .mp-contact-number { margin-block: 25px; }
 .ministry-page .mp-contact-number span { display: block; font-size: 13px; }
 .ministry-page .mp-contact-number a { font-size: clamp(22px, 3vw, 30px); color: var(--green); text-decoration: none; font-weight: 700; }
-.ministry-page .mp-contact-email { display: inline-flex; align-items: center; gap: 9px; margin: 18px 0 0; color: var(--green); font-size: 15px; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.ministry-page .mp-contact-email { display: flex; align-items: center; width: fit-content; max-width: 100%; gap: 9px; margin: 18px 0 0; color: var(--green); font-size: 15px; font-weight: 700; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
 .ministry-page .mp-contact-email:hover { color: var(--green-dark); text-decoration: underline; text-underline-offset: 4px; }
 .ministry-page .mp-contact-email .social-icon { width: 20px; height: 20px; flex: 0 0 20px; }
 .ministry-page .mp-contact-location { margin-top: 40px; }
