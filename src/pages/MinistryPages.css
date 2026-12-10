@@ -122,7 +122,13 @@
 .ministry-page .mp-feature-photo img { position: absolute; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.22, .75, .25, 1); }
 .ministry-page .mp-feature-photo:hover img { transform: scale(1.04); }
 .ministry-page .mp-feature-photo-dual { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 8px; }
-.ministry-page .mp-feature-photo-dual img { position: relative; min-width: 0; min-height: 0; }
+.ministry-page .mp-feature-photo-dual img { position: relative; min-width: 0; min-height: 0; object-fit: contain; background: #0c382f; }
+.ministry-page .mp-media-feature-dual { display: grid; grid-template-columns: 1fr; gap: 0; }
+.ministry-page .mp-media-feature-dual .mp-feature-copy-top { padding: clamp(30px, 5vw, 65px) clamp(30px, 5vw, 80px) 25px; }
+.ministry-page .mp-media-feature-dual .mp-feature-copy-top h2 { margin-bottom: 0; }
+.ministry-page .mp-media-feature-dual .mp-feature-copy-top p:last-child { margin-bottom: 0; }
+.ministry-page .mp-media-feature-dual .mp-feature-photo { min-height: 0; aspect-ratio: 2.4 / 1; }
+.ministry-page .mp-media-feature-dual .mp-feature-action { padding: 25px clamp(30px, 5vw, 80px) clamp(30px, 5vw, 65px); }
 .ministry-page .mp-feature-copy { padding: clamp(30px, 5vw, 80px); align-self: center; }
 .ministry-page .mp-feature-copy h2 { color: #fff; font-size: clamp(32px, 3.5vw, 48px); }
 .ministry-page .mp-feature-copy p { color: #e4eee8; }
@@ -196,6 +202,9 @@ html:has(.mp-lightbox[open]) { overflow: hidden; }
   .ministry-page .mp-media-feature { grid-template-columns: minmax(0, 1fr); }
   .ministry-page .mp-feature-photo { min-height: 0; aspect-ratio: 3 / 2; }
   .ministry-page .mp-feature-photo-dual { gap: 5px; padding: 5px; }
+  .ministry-page .mp-media-feature-dual .mp-feature-copy-top { padding: 32px 6% 22px; }
+  .ministry-page .mp-media-feature-dual .mp-feature-action { padding: 22px 6% 40px; }
+  .ministry-page .mp-media-feature-dual .mp-feature-photo { aspect-ratio: 1.7 / 1; }
   .ministry-page .mp-feature-copy { padding: 32px 6% 40px; }
   .ministry-page .mp-feature-copy::before { display: none; }
   .ministry-page .mp-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
