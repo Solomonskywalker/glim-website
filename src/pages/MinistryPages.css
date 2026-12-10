@@ -85,8 +85,10 @@
 }
 @media (max-width: 650px) {
   .ministry-page .mp-section { padding-block: 55px; }
-  .ministry-page .contact-location-map { grid-template-columns: 1fr; gap: 24px; }
-  .ministry-page .contact-map-wrap .location-map { min-height: 0; aspect-ratio: 16 / 10; }
+  .ministry-page .contact-location-map { display: block; }
+  .ministry-page .contact-location-copy { margin-bottom: 22px; }
+  .ministry-page .contact-map-wrap { width: 100%; max-width: none; }
+  .ministry-page .contact-map-wrap .location-map { width: 100%; min-height: 0; aspect-ratio: 16 / 10; }
   .ministry-page .contact-map-wrap .location-map iframe { min-height: 0; height: 100%; }
   .ministry-page .mp-contact-email { align-items: flex-start; gap: 12px; width: 100%; font-size: 14px; line-height: 1.6; }
   .ministry-page .mp-contact-email .social-icon { margin-top: 2px; }
@@ -155,7 +157,7 @@
 .ministry-page .contact-location-copy h3 { margin-bottom: 12px; font-size: clamp(22px, 3vw, 30px); }
 .ministry-page .contact-location-copy p { margin-bottom: 10px; }
 .ministry-page .contact-map-instruction { margin-top: 24px; color: var(--green); font-size: 13px; font-weight: 700; }
-.ministry-page .contact-map-wrap { max-width: 1050px; }
+.ministry-page .contact-map-wrap { width: 100%; max-width: 1050px; }
 .visit-form-dialog { width: min(620px, calc(100% - 32px)); max-width: 620px; padding: 0; border: 0; border-radius: 14px; color: var(--ink); background: transparent; box-shadow: 0 24px 70px #03110e66; }
 .visit-form-dialog::backdrop { background: #03110eb8; backdrop-filter: blur(5px); }
 .visit-form { padding: clamp(26px, 5vw, 48px); background: var(--cream); }
