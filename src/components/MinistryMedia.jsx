@@ -6,9 +6,10 @@ export function MediaFeature({ path }) {
   const config = pageMedia[path];
   if (!config) return null;
   const [image, title, text, href, label] = config.feature;
-  const photo = photos[image];
+  const photoKeys = Array.isArray(image) ? image : [image];
+  const featurePhotos = photoKeys.map(key => photos[key]);
   const content = <>{label}</>;
-  return <section className="mp-media-feature"><div className="mp-feature-photo"><img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" width="960" height="640"/></div><div className="mp-feature-copy"><p className="mp-eyebrow">Faith in every moment</p><h2>{title}</h2><p>{text}</p>{href.startsWith('https') ? <a className="mp-button mp-button-light" href={href} target="_blank" rel="noopener noreferrer">{content}</a> : <Link className="mp-button mp-button-light" to={href}>{content}</Link>}</div></section>;
+  return <section className="mp-media-feature"><div className={`mp-feature-photo ${featurePhotos.length > 1 ? 'mp-feature-photo-dual' : ''}`}>{featurePhotos.map(photo => <img key={photo.src} src={photo.src} alt={photo.alt} loading="lazy" decoding="async" width="960" height="640"/>)}</div><div className="mp-feature-copy"><p className="mp-eyebrow">Faith in every moment</p><h2>{title}</h2>{text && <p>{text}</p>}{href.startsWith('https') ? <a className="mp-button mp-button-light" href={href} target="_blank" rel="noopener noreferrer">{content}</a> : <Link className="mp-button mp-button-light" to={href}>{content}</Link>}</div></section>;
 }
 
 export function PhotoGallery({ path }) {
