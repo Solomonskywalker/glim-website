@@ -244,7 +244,52 @@ html:has(.mp-lightbox[open]) { overflow: hidden; }
   outline: 0;
 }
 
-.visit-form-actions .mp-button { min-width: 160px; }
+.visit-form .mp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
+  min-height: 50px;
+  padding: 13px 22px;
+  border: 1px solid #176b50;
+  border-radius: 999px;
+  background: #176b50;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: 0 10px 24px #1046371c;
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.visit-form .mp-button:hover {
+  background: #104637;
+  border-color: #104637;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px #1046372b;
+}
+
+.visit-form .mp-button-outline {
+  background: transparent;
+  color: #176b50;
+  box-shadow: none;
+}
+
+.visit-form .mp-button-outline:hover {
+  background: #176b50;
+  border-color: #176b50;
+  color: #fff;
+  box-shadow: 0 10px 22px #10463724;
+}
+
+.visit-form .mp-button:focus-visible {
+  outline: 3px solid #d7b56d;
+  outline-offset: 3px;
+}
+
+.visit-form .mp-button:active { transform: translateY(0); }
 
 @media (max-width: 650px) {
   .visit-form-dialog {
