@@ -195,6 +195,91 @@ html:has(.mp-lightbox[open]) { overflow: hidden; }
   .ministry-page *, .ministry-page *::before, .ministry-page *::after { transition: none; scroll-behavior: auto; }
 }
 
+/* Visit form: the dialog is shared by the homepage and ministry pages. */
+.visit-form-dialog {
+  box-sizing: border-box;
+  width: min(620px, calc(100% - 32px));
+  max-height: min(760px, calc(100dvh - 24px));
+  overflow-y: auto;
+  background: #fff;
+}
+
+.visit-form {
+  border: 1px solid #dfe6e2;
+  border-radius: 14px;
+  background: #f7f8f3;
+}
+
+.visit-form-heading {
+  margin: clamp(-26px, -5vw, -48px) clamp(-26px, -5vw, -48px) 24px;
+  padding: clamp(26px, 5vw, 38px) clamp(26px, 5vw, 48px) 24px;
+  background: #104637;
+  color: #fff;
+}
+
+.visit-form-heading .mp-eyebrow { color: #ead39d; }
+.visit-form h2 { color: #fff; }
+.visit-form-heading + p { margin-top: 24px; }
+
+.visit-form-close {
+  border-color: #ffffff55;
+  background: #ffffff18;
+  color: #fff;
+}
+
+.visit-form-close:hover { background: #ffffff30; }
+
+.visit-form input,
+.visit-form textarea {
+  border: 1px solid #b8c9c0;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.visit-form input:focus,
+.visit-form textarea:focus {
+  border-color: #176b50;
+  box-shadow: 0 0 0 3px #dff0e8;
+  outline: 0;
+}
+
+.visit-form-actions .mp-button { min-width: 160px; }
+
+@media (max-width: 650px) {
+  .visit-form-dialog {
+    width: calc(100% - 24px);
+    max-height: calc(100dvh - 24px);
+    margin: 12px auto;
+  }
+
+  .visit-form {
+    padding: 22px 18px 20px;
+    border-radius: 12px;
+  }
+
+  .visit-form-heading {
+    margin: -22px -18px 22px;
+    padding: 22px 18px 20px;
+  }
+
+  .visit-form h2 {
+    max-width: 14ch;
+    font-size: clamp(26px, 8vw, 34px);
+    line-height: 1.15;
+  }
+
+  .visit-form input,
+  .visit-form textarea { font-size: 16px; }
+
+  .visit-form-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .visit-form-actions .mp-button { width: 100%; }
+}
+
 /* A shorter editorial crop of the white-suit portrait, on the About page only. */
 .ministry-page .mp-portrait { aspect-ratio: 6 / 5; height: auto; max-height: 430px; object-fit: cover; object-position: 50% 25%; }
 @media (max-width: 650px) {
