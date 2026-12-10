@@ -344,3 +344,30 @@ html:has(.mp-lightbox[open]) { overflow: hidden; }
 @media (max-width: 650px) {
   .ministry-page .mp-portrait { aspect-ratio: 1; max-height: 380px; object-position: 50% 23%; }
 }
+
+/* Keep the contact map below its instruction and full-width on mobile/tablet. */
+@media (max-width: 850px) {
+  .ministry-page .contact-location-map {
+    display: block;
+  }
+
+  .ministry-page .contact-location-copy {
+    margin-bottom: 22px;
+  }
+
+  .ministry-page .contact-map-wrap,
+  .ministry-page .contact-map-wrap .location-map {
+    width: 100%;
+    max-width: none;
+  }
+
+  .ministry-page .contact-map-wrap .location-map {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .ministry-page .contact-map-wrap .location-map iframe {
+    height: 100%;
+    min-height: 0;
+  }
+}
