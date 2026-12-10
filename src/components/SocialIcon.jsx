@@ -6,6 +6,7 @@ const paths = {
   tiktok: <><path d="M14 4v10.2a3.8 3.8 0 1 1-3-3.7"/><path d="M14 4c.5 2.1 1.8 3.5 4 4"/></>,
   facebook: <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a22 22 0 0 0-2.4-.1c-2.4 0-4 1.5-4 4.1V10H8v3h2.4v8h3.1Z"/>,
   instagram: <><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></>,
+  email: <><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></>,
 };
 
 export default function SocialIcon({ name, label }) {

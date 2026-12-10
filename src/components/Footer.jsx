@@ -4,6 +4,7 @@ import BrandLogo from "./BrandLogo";
 import LocationMap from "./LocationMap";
 import VisitForm from "./VisitForm";
 import SocialIcon from "./SocialIcon";
+import { ministry } from "./ministryDetails";
 
 function Footer() {
   const [visitFormOpen, setVisitFormOpen] = useState(false);
@@ -34,6 +35,9 @@ function Footer() {
                href="https://wa.me/237670025147"
                target="_blank" rel="noreferrer">
               <span className="social-link-content"><SocialIcon name="whatsapp" />WhatsApp: +237 670 025 147</span>
+            </a>
+            <a className="footer-contact-link" href={`mailto:${ministry.email}`}>
+              <span className="social-link-content"><SocialIcon name="email" />{ministry.email}</span>
             </a>
           </div>
 
