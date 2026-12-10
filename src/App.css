@@ -981,6 +981,7 @@
 }
 
 .location-map {
+  position: relative;
   width: 100%;
   min-height: 320px;
   overflow: hidden;
@@ -994,6 +995,19 @@
   width: 100%;
   min-height: 320px;
   border: 0;
+}
+
+.location-map-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  border-radius: inherit;
+}
+
+.location-map-link:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: -5px;
 }
 
 .location-map-compact,
