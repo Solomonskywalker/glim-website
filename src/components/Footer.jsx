@@ -51,10 +51,10 @@ function Footer() {
             </div>
           </div>
 
-          <div className="footer-column footer-map-column">
+          {/* <div className="footer-column footer-map-column">
             <h3>Find us</h3>
             <LocationMap compact />
-          </div>
+          </div> */}
 
         </div>
 
