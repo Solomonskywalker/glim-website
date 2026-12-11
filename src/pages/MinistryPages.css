@@ -52,6 +52,7 @@
 .ministry-page .mp-socials p { font-size: 13px; margin: 4px 0 0; }
 .ministry-page .mp-event { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 45px; margin-top: 35px; }
 .ministry-page .mp-event-day { background: var(--green-dark); color: white; border-radius: 8px; padding: 45px 20px; text-align: center; align-self: start; border-bottom: 5px solid var(--gold); }
+.ministry-page .mp-event > .mp-event-day { margin-top: 40px; }
 .ministry-page .mp-event-day span { display: block; font-size: 11px; letter-spacing: 2px; }
 .ministry-page .mp-event-day strong { display: block; font: 34px 'Playfair Display', Georgia, serif; margin-block: 18px; }
 .ministry-page .mp-gratitude { text-align: center; max-width: 800px; margin: auto; }
@@ -99,6 +100,7 @@
   .ministry-page .mp-card, .ministry-page .mp-form { padding: 25px; }
   .ministry-page .mp-intro { font-size: 16px; }
   .ministry-page .mp-event-day { padding: 25px; }
+  .ministry-page .mp-event > .mp-event-day { margin-top: 0; }
   .ministry-page .mp-actions { align-items: stretch; flex-direction: column; }
 }
 
