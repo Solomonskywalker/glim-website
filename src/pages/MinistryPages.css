@@ -34,6 +34,9 @@
 .ministry-page .mp-button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
 .ministry-page .mp-button-outline { background: transparent; color: var(--green); box-shadow: none; }
 .ministry-page .mp-button-outline:hover { color: white; box-shadow: 0 10px 22px #10463724; }
+.ministry-page .mp-whatsapp { gap: 10px; border-color: #25d366; background: #f3fff7; color: #167c3e; box-shadow: 0 8px 20px #25d3661f; }
+.ministry-page .mp-whatsapp .social-icon { width: 20px; height: 20px; padding: 4px; border-radius: 50%; background: #25d366; color: white; box-sizing: content-box; }
+.ministry-page .mp-whatsapp:hover { border-color: #128c4a; background: #128c4a; color: white; box-shadow: 0 12px 26px #128c4a3b; }
 .ministry-page .mp-text-link { display: inline-block; font-weight: 700; font-size: 14px; color: var(--green); text-underline-offset: 5px; }
 .ministry-page .mp-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; align-items: center; }
 .ministry-page .mp-beliefs { list-style: decimal-leading-zero; padding-left: 40px; max-width: 880px; }

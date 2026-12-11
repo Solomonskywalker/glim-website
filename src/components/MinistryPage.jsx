@@ -14,7 +14,7 @@ export function ExternalLink({ href, children, className = 'mp-button' }) {
   return <a href={href} className={className} target="_blank" rel="noopener noreferrer">{children}</a>;
 }
 export function WhatsApp({ children = 'Contact us on WhatsApp', message, className }) {
-  return <ExternalLink className={className} href={`${ministry.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`}><span className="social-link-content"><SocialIcon name="whatsapp"/>{children}</span></ExternalLink>;
+  return <ExternalLink className={`${className || 'mp-button'} mp-whatsapp`} href={`${ministry.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`}><span className="social-link-content"><SocialIcon name="whatsapp"/>{children}</span></ExternalLink>;
 }
 export function PageSection({ eyebrow, title, children, tone = '', id, className = '', mediaImage }) {
   const imageStyle = mediaImage ? {
