@@ -28,6 +28,9 @@
 .ministry-page .mp-number { display: block; font-size: 11px; letter-spacing: 1.8px; color: #39715c; font-weight: 700; margin-bottom: 25px; }
 .ministry-page .mp-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 65px; align-items: center; }
 .ministry-page .mp-portrait { width: 100%; max-height: 560px; object-fit: contain; border-radius: 10px; background: #e9ede7; }
+.ministry-page .mp-women-fellowship .mp-split { gap: clamp(30px, 5vw, 70px); }
+.ministry-page .mp-women-fellowship img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+.ministry-page .mp-women-fellowship p:not(.mp-eyebrow) { max-width: 520px; }
 .ministry-page .mp-role { color: var(--green); font-weight: 700; }
 .ministry-page .mp-button { display: inline-flex; gap: 12px; align-items: center; justify-content: center; padding: 13px 22px; min-height: 50px; border: 1px solid var(--green); border-radius: 999px; background: var(--green); color: white; text-decoration: none; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 10px 24px #1046371c; transition: background .2s, border-color .2s, box-shadow .2s, transform .2s; }
 .ministry-page .mp-button:hover { background: var(--green-dark); border-color: var(--green-dark); transform: translateY(-2px); box-shadow: 0 14px 28px #1046372b; }
