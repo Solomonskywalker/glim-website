@@ -1,66 +1,68 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import BrandLogo from "./BrandLogo";
-import LocationMap from "./LocationMap";
 import VisitForm from "./VisitForm";
 import SocialIcon from "./SocialIcon";
 import { ministry } from "./ministryDetails";
+import "./Footer.css";
+
+const quickLinks = [
+  ["About Us", "/about"],
+  ["Visit", "/visit"],
+  ["Sermons", "/sermons"],
+  ["Events", "/events"],
+  ["Get Involved", "/get-involved"],
+  ["Give", "/give"],
+];
 
 function Footer() {
   const [visitFormOpen, setVisitFormOpen] = useState(false);
+
   return (
     <footer className="site-footer">
       <div className="footer-container">
         <div className="footer-main">
-
           <div className="footer-brand">
-            <Link to="/" className="footer-logo">
+            <Link to="/" className="footer-logo" aria-label="Grace Love International Ministries home">
               <BrandLogo />
+              <span className="footer-wordmark">Grace Love<span>International Ministries</span></span>
             </Link>
-            <p className="footer-description">
-              A place of prayer, the Word, and the love of Jesus Christ.
-            </p>
-          </div>
-
-          <div className="footer-column">
-            <h3>Visit Us</h3>
-            <p>Every Sunday at 9:00 AM</p>
-            <p>Bonendale Abattoir, opposite Petit Bonassama Hospital</p>
-            <button type="button" className="footer-visit-button" onClick={() => setVisitFormOpen(true)}>Plan your visit</button>
-          </div>
-
-          <div className="footer-column">
-            <h3>Get in Touch</h3>
-            <a className="footer-contact-link"
-               href="https://wa.me/237670025147"
-               target="_blank" rel="noreferrer">
-              <span className="social-link-content"><SocialIcon name="whatsapp" />WhatsApp: +237 670 025 147</span>
-            </a>
-            <a className="footer-contact-link" href={`mailto:${ministry.email}`}>
-              <span className="social-link-content"><SocialIcon name="email" />{ministry.email}</span>
-            </a>
-          </div>
-
-          <div className="footer-column">
-            <h3>Watch & Connect</h3>
-            <div className="footer-links">
-              <a href="https://www.youtube.com/@GLIMTV-bz7dz"
-                 target="_blank" rel="noreferrer">
-                <span className="social-link-content"><SocialIcon name="youtube" />Watch on YouTube</span>
-              </a>
+            <p className="footer-description">A place of prayer, the Word, and the love of Jesus Christ.</p>
+            <p className="footer-brand-tagline">Grace • Love • Faith</p>
+            <div className="footer-socials" aria-label="Connect with us">
+              <a href={ministry.whatsapp} target="_blank" rel="noreferrer" aria-label="Chat with us on WhatsApp"><SocialIcon name="whatsapp" /></a>
+              <a href={ministry.youtube} target="_blank" rel="noreferrer" aria-label="Watch GLIM TV on YouTube"><SocialIcon name="youtube" /></a>
             </div>
           </div>
 
-          {/* <div className="footer-column footer-map-column">
-            <h3>Find us</h3>
-            <LocationMap compact />
-          </div> */}
+          <nav className="footer-column" aria-label="Footer quick links">
+            <h3>Quick Links</h3>
+            <div className="footer-links">
+              {quickLinks.map(([label, path]) => <Link key={path} to={path}>{label}</Link>)}
+            </div>
+          </nav>
 
+          <div className="footer-column">
+            <h3>Visit Us</h3>
+            <div className="footer-details">
+              <p>Every Sunday at 9:00 AM</p>
+              <p>{ministry.address}</p>
+              <button type="button" className="footer-visit-button" onClick={() => setVisitFormOpen(true)}>Plan your visit</button>
+            </div>
+          </div>
+
+          <div className="footer-column">
+            <h3>Contact</h3>
+            <div className="footer-details">
+              <a className="footer-contact-link" href={ministry.whatsapp} target="_blank" rel="noreferrer"><SocialIcon name="whatsapp" /><span>{ministry.phone}</span></a>
+              <a className="footer-contact-link" href={`mailto:${ministry.email}`}><SocialIcon name="email" /><span>{ministry.email}</span></a>
+              <a className="footer-contact-link" href={ministry.directions} target="_blank" rel="noreferrer"><span className="footer-pin" aria-hidden="true">⌖</span><span>Get directions</span></a>
+            </div>
+          </div>
         </div>
 
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Grace Love International Ministries. All rights reserved.</p>
-          <p className="footer-bottom-tagline">Grace • Love • Faith</p>
         </div>
       </div>
       <VisitForm open={visitFormOpen} onClose={() => setVisitFormOpen(false)} />
