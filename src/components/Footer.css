@@ -7,7 +7,7 @@
 .site-footer .footer-container { width: min(1320px, 100%); }
 .site-footer .footer-main {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr) minmax(0, 1fr) minmax(250px, 1.35fr);
   gap: clamp(28px, 4vw, 72px);
   align-items: start;
   padding-bottom: 52px;
