@@ -85,6 +85,10 @@
 .ministry-page .mp-closing .mp-eyebrow { color: #ead39d; margin-bottom: 15px; }
 .ministry-page .mp-button-light { flex-shrink: 0; background: #fff; color: var(--green-dark); border-color: white; }
 .ministry-page .mp-button-light:hover { background: var(--mint); }
+
+/* Keep the visit actions compact and orderly on wide screens. */
+.ministry-page-visit .mp-actions { gap: 12px; }
+.ministry-page-visit .mp-button { min-height: 44px; padding: 10px 18px; font-size: 13px; }
 @media (max-width: 850px) {
   .ministry-page .mp-grid { grid-template-columns: 1fr; }
   .ministry-page .mp-split { gap: 35px; }
@@ -109,6 +113,7 @@
   .ministry-page .mp-event-day { padding: 25px; }
   .ministry-page .mp-event > .mp-event-day { align-self: start; }
   .ministry-page .mp-actions { align-items: stretch; flex-direction: column; }
+  .ministry-page-visit .mp-button { min-height: 48px; }
 }
 
 .ministry-page .mp-flyer { max-width: 670px; margin: 30px auto 0; }
